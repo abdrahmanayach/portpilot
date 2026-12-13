@@ -1,0 +1,29 @@
+{
+  "name": "portpilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs",
+  "author": "PortPilot",
+  "description": "Windows TCP listener manager",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "electron .",
+    "pack": "npm run build && node desktop/package.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.91.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.2",
+    "typescript": "7.0.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/node": "26.6.12",
+    "electron": "45.7.0"
+  }
+}
